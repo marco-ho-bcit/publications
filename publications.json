@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-07",
  "types": [
   {
    "id": "conference",
@@ -36,7 +36,7 @@
  ],
  "items": [
   {
-   "key": "ECE2027",
+   "key": "C36-ECE2027",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
@@ -49,7 +49,7 @@
    "label": "C34"
   },
   {
-   "key": "ECAH2027",
+   "key": "C35-ECAH2027",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
@@ -62,7 +62,7 @@
    "label": "C33"
   },
   {
-   "key": "ICIET2027-45",
+   "key": "C34-ICIET2027-45",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
@@ -75,7 +75,7 @@
    "label": "C32"
   },
   {
-   "key": "SIGCSE2027",
+   "key": "C33-SIGCSE2027",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
@@ -88,7 +88,7 @@
    "label": "C31"
   },
   {
-   "key": "IICE2027",
+   "key": "C32-IICE2027",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
@@ -101,33 +101,33 @@
    "label": "C30"
   },
   {
-   "key": "TALE2026-415",
+   "key": "C31-TALE2026-415",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
    "year": 2026,
    "title": "Teachers' Perceptions of Conditional Equity in Artificial Intelligence Use",
    "authors": "M. P.-C. Lin, D. H. Chang, V. Lin, M. Chang, M. Ho, and J. Ryoo",
-   "html": "M. P.-C. Lin, D. H. Chang, V. Lin, M. Chang, <strong>M. Ho</strong>, and J. Ryoo, “Teachers’ Perceptions of Conditional Equity in Artificial Intelligence Use,” to be presented at 2026 IEEE International Conference on Engineering, Technology and Education (TALE), Pattaya, Thailand, Dec. 2–4, 2026.",
-   "search": "m. p.-c. lin, d. h. chang, v. lin, m. chang, m. ho, and j. ryoo teachers' perceptions of conditional equity in artificial intelligence use to be presented at 2026 ieee international conference on engineering, technology and education (tale) pattaya, thailand dec. 2–4, 2026",
+   "html": "M. P.-C. Lin, D. H. Chang, V. Lin, M. Chang, <strong>M. Ho</strong>, and J. Ryoo, “Teachers’ Perceptions of Conditional Equity in Artificial Intelligence Use,” presented at 2026 IEEE International Conference on Engineering, Technology and Education (TALE), Pattaya, Thailand, Dec. 2–4, 2026.",
+   "search": "m. p.-c. lin, d. h. chang, v. lin, m. chang, m. ho, and j. ryoo teachers' perceptions of conditional equity in artificial intelligence use presented at 2026 ieee international conference on engineering, technology and education (tale) pattaya, thailand dec. 2–4, 2026",
    "number": 29,
    "label": "C29"
   },
   {
-   "key": "TALE2026-57",
+   "key": "C30-TALE2026-57",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
    "year": 2026,
    "title": "The Brand War: A Gamified AI-Feedback System for Time-Limited EFL Writing",
    "authors": "J.-Y. Huang, V. Lin, Y. Park, Y. Miao, Y.-h. Hsiao, M. P.-C. Lin, D. Chang, S. M. Park, M. Ho, M. S. Hsiao, and J. Ryoo",
-   "html": "J.-Y. Huang, V. Lin, Y. Park, Y. Miao, Y.-h. Hsiao, M. P.-C. Lin, D. Chang, S. M. Park, <strong>M. Ho</strong>, M. S. Hsiao, and J. Ryoo, “The Brand War: A Gamified AI-Feedback System for Time-Limited EFL Writing,” to be presented at 2026 IEEE International Conference on Engineering, Technology and Education (TALE), Pattaya, Thailand, Dec. 2–4, 2026.",
-   "search": "j.-y. huang, v. lin, y. park, y. miao, y.-h. hsiao, m. p.-c. lin, d. chang, s. m. park, m. ho, m. s. hsiao, and j. ryoo the brand war: a gamified ai-feedback system for time-limited efl writing to be presented at 2026 ieee international conference on engineering, technology and education (tale) pattaya, thailand dec. 2–4, 2026",
+   "html": "J.-Y. Huang, V. Lin, Y. Park, Y. Miao, Y.-h. Hsiao, M. P.-C. Lin, D. Chang, S. M. Park, <strong>M. Ho</strong>, M. S. Hsiao, and J. Ryoo, “The Brand War: A Gamified AI-Feedback System for Time-Limited EFL Writing,” be presented at 2026 IEEE International Conference on Engineering, Technology and Education (TALE), Pattaya, Thailand, Dec. 2–4, 2026.",
+   "search": "j.-y. huang, v. lin, y. park, y. miao, y.-h. hsiao, m. p.-c. lin, d. chang, s. m. park, m. ho, m. s. hsiao, and j. ryoo the brand war: a gamified ai-feedback system for time-limited efl writing be presented at 2026 ieee international conference on engineering, technology and education (tale) pattaya, thailand dec. 2–4, 2026",
    "number": 28,
    "label": "C28"
   },
   {
-   "key": "ACE2026",
+   "key": "C29-ACE2026",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
