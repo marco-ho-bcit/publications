@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-17",
  "types": [
   {
    "id": "conference",
@@ -36,7 +36,7 @@
  ],
  "items": [
   {
-   "key": "C36-ECE2027",
+   "key": "C37-ECE2027",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
@@ -45,11 +45,11 @@
    "authors": "M. P.-C. Lin, J.-Y. Huang, G. Tembrevilla, G. M. Bowen, M. Ho, and J. Ryoo",
    "html": "M. P.-C. Lin, J.-Y. Huang, G. Tembrevilla, G. M. Bowen, <strong>M. Ho</strong>, and J. Ryoo, “Task Design in Research on Teacher Decisions About AI Feedback,” to be presented at the 15th European Conference on Education (ECE), London, United Kingdom, Jul. 15–19, 2027.",
    "search": "m. p.-c. lin, j.-y. huang, g. tembrevilla, g. m. bowen, m. ho, and j. ryoo task design in research on teacher decisions about ai feedback to be presented at the 15th european conference on education (ece) london, united kingdom jul. 15–19, 2027",
-   "number": 34,
-   "label": "C34"
+   "number": 35,
+   "label": "C35"
   },
   {
-   "key": "C35-ECAH2027",
+   "key": "C36-ECAH2027",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
@@ -58,11 +58,11 @@
    "authors": "M. P.-C. Lin, J.-Y. Huang, D. H. Chang, C. Chi, J. Ryoo, and M. Ho",
    "html": "M. P.-C. Lin, J.-Y. Huang, D. H. Chang, C. Chi, J. Ryoo, and <strong>M. Ho</strong>, “Reporting AI Use and Explaining Student Contribution in University Disclosure Resources,” to be presented at the 15th European Conference on Arts &amp; Humanities (ECAH), Dublin, Ireland, Jun. 23–27, 2027.",
    "search": "m. p.-c. lin, j.-y. huang, d. h. chang, c. chi, j. ryoo, and m. ho reporting ai use and explaining student contribution in university disclosure resources to be presented at the 15th european conference on arts &amp; humanities (ecah) dublin, ireland jun. 23–27, 2027",
-   "number": 33,
-   "label": "C33"
+   "number": 34,
+   "label": "C34"
   },
   {
-   "key": "C34-ICIET2027-45",
+   "key": "C35-ICIET2027-45",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
@@ -71,11 +71,11 @@
    "authors": "M. Ho, M. P.-C. Lin, R. R. Amin, D. Chang, and J. Ryoo",
    "html": "<strong>M. Ho</strong>, M. P.-C. Lin, R. R. Amin, D. Chang, and J. Ryoo, “Silent on Code? A Computing Lens on Generative AI Guidance at Canadian Polytechnics and Research Universities,” to be presented at the 15th International Conference on Information and Education Technology (ICIET), Osaka, Japan, Apr. 9–12, 2027.",
    "search": "m. ho, m. p.-c. lin, r. r. amin, d. chang, and j. ryoo silent on code? a computing lens on generative ai guidance at canadian polytechnics and research universities to be presented at the 15th international conference on information and education technology (iciet) osaka, japan apr. 9–12, 2027",
-   "number": 32,
-   "label": "C32"
+   "number": 33,
+   "label": "C33"
   },
   {
-   "key": "C33-SIGCSE2027",
+   "key": "C34-SIGCSE2027",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
@@ -84,11 +84,11 @@
    "authors": "M. Ho, C. Orr, and J. Ryoo",
    "html": "<strong>M. Ho</strong>, C. Orr, and J. Ryoo, <a href=\"https://doi.org/10.1145/3857222.3860211\" target=\"_blank\" rel=\"noopener\">“When an AI-Only Challenge Concentrates in One or Two Students: Lessons from Embedding a Generative-AI Feature Sprint in a Team Project Course,”</a> to be presented at the 58th ACM Technical Symposium on Computer Science Education (SIGCSE TS), Sacramento, California, United States, Feb. 17–20, 2027.",
    "search": "m. ho, c. orr, and j. ryoo when an ai-only challenge concentrates in one or two students: lessons from embedding a generative-ai feature sprint in a team project course to be presented at the 58th acm technical symposium on computer science education (sigcse ts) sacramento, california, united states feb. 17–20, 2027",
-   "number": 31,
-   "label": "C31"
+   "number": 32,
+   "label": "C32"
   },
   {
-   "key": "C32-IICE2027",
+   "key": "C33-IICE2027",
    "type": "conference",
    "status": "accepted",
    "area": "edu",
@@ -97,6 +97,19 @@
    "authors": "D. Chang, M. P.-C. Lin, D. Yang, J.-Y. Huang, M. Ho, and J. Ryoo",
    "html": "D. Chang, M. P.-C. Lin, D. Yang, J.-Y. Huang, <strong>M. Ho</strong>, and J. Ryoo, “Designing A Knowledge-Graph-Based Learning Environment for Self Regulated Learning in Computer Science Education,” to be presented at the 12th IAFOR International Conference on Education in Hawaii (IICE), Honolulu, Hawaii, United States, Jan. 8–11, 2027.",
    "search": "d. chang, m. p.-c. lin, d. yang, j.-y. huang, m. ho, and j. ryoo designing a knowledge-graph-based learning environment for self regulated learning in computer science education to be presented at the 12th iafor international conference on education in hawaii (iice) honolulu, hawaii, united states jan. 8–11, 2027",
+   "number": 31,
+   "label": "C31"
+  },
+  {
+   "key": "C32-eLearn-67027",
+   "type": "conference",
+   "status": "accepted",
+   "area": "edu",
+   "year": 2026,
+   "title": "Rehumanizing AI-Supported Networked Learning through Peer Connection, Critical AI Literacy, and Trust in Postdigital Classrooms",
+   "authors": "D. Chang, M. P.-C. Lin, J.-Y. Huang, C. Chi, M. Ho, and J. Ryoo",
+   "html": "D. Chang, M. P.-C. Lin, J.-Y. Huang, C. Chi, <strong>M. Ho</strong>, and J. Ryoo, “Rehumanizing AI-Supported Networked Learning through Peer Connection, Critical AI Literacy, and Trust in Postdigital Classrooms,” to be presented at eLearn 2026, Online, Dec. 17–18, 2026.",
+   "search": "d. chang, m. p.-c. lin, j.-y. huang, c. chi, m. ho, and j. ryoo rehumanizing ai-supported networked learning through peer connection, critical ai literacy, and trust in postdigital classrooms to be presented at elearn 2026 online dec. 17–18, 2026",
    "number": 30,
    "label": "C30"
   },
